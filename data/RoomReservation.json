@@ -1,0 +1,4 @@
+[
+  {  "reservationCode":"123",  "entryDate":"2025-11-08",  "departure_Date":"",  "customerName":"Andrea",  "roomNumber":"01","active":true  },
+  {  "reservationCode":"456",  "entryDate":"2025-11-08",  "departure_Date":"2025-11-11",  "customerName":"Andrea",  "roomNumber":"02","active":false  }
+]

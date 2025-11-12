@@ -1,0 +1,5 @@
+[
+  {  "roomNumber":"01",  "type":"SIMPLE",  "estado":"AVAILABLE",  "employeeName":"admin"  },
+  {  "roomNumber":"02",  "type":"DOUBLE",  "estado":"AVAILABLE",  "employeeName":"admin"  },
+  {  "roomNumber":"03",  "type":"SUITE",  "estado":"AVAILABLE",  "employeeName":"andrea"  }
+]
